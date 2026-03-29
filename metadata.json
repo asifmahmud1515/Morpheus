@@ -1,0 +1,7 @@
+{
+  "name": "Morpheus Dream Journal",
+  "description": "A multi-modal dream journal that transcribes voice recordings, generates surrealist imagery, and provides Jungian psychological interpretations.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
